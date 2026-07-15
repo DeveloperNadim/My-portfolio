@@ -290,8 +290,13 @@ header {
   border: 1px solid #d8d0bd;
   border-radius: 4px;
   padding: 26px 26px 24px;
+  transition: 0.3s;
+  cursor: pointer;
 }
-
+.project-card:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
 .project-tag {
   font-family: 'Fraunces', serif;
   font-size: 11px;

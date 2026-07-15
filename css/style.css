@@ -404,3 +404,202 @@ footer {
   border-top: 1px solid #d8d0bd;
   padding-top: 26px;
 }
+/* =====================================================
+   RESPONSIVE — TABLET (max-width: 1024px)
+===================================================== */
+@media (max-width: 1024px) {
+  .project-grid {
+    gap: 20px;
+  }
+}
+
+/* =====================================================
+   RESPONSIVE — TABLET (max-width: 768px)
+===================================================== */
+@media (max-width: 768px) {
+  /* ---------- NAVBAR ---------- */
+  nav .logo ul {
+    gap: 20px;
+  }
+
+  nav .logo h2 {
+    font-size: 18px;
+  }
+
+  /* ---------- HERO ---------- */
+  header {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 60px 24px;
+    gap: 32px;
+  }
+
+  .header-left,
+  .header-right {
+    flex: unset;
+    width: 100%;
+  }
+
+  .header-left h4 {
+    justify-content: center;
+  }
+
+  .header-left p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-btn1,
+  .hero-btn2 {
+    margin: 8px 6px 0;
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about-me {
+    flex-direction: column;
+    padding: 60px 24px;
+    gap: 32px;
+  }
+
+  .about-left {
+    width: 100%;
+  }
+
+  .about-left img {
+    max-width: 320px;
+  }
+
+  .about-right {
+    width: 100%;
+  }
+
+  .about-p1,
+  .about-p2 {
+    max-width: 100%;
+  }
+
+  .skills {
+    max-width: 100%;
+  }
+
+  /* ---------- WORK ---------- */
+  .work {
+    padding: 60px 24px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    padding: 50px 24px 26px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .footer-inner h2 {
+    font-size: 28px;
+    max-width: 100%;
+  }
+}
+
+/* =====================================================
+   RESPONSIVE — MOBILE (max-width: 480px)
+===================================================== */
+@media (max-width: 480px) {
+  /* ---------- NAVBAR ---------- */
+  nav .logo {
+    height: auto;
+    flex-direction: column;
+    padding: 16px 20px;
+    gap: 12px;
+  }
+
+  nav .logo ul {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav .logo ul li a {
+    font-size: 13px;
+  }
+
+  /* ---------- HERO ---------- */
+  header {
+    padding: 40px 20px;
+  }
+
+  .header-left h4 {
+    font-size: 11px;
+  }
+
+  .header-left h1 {
+    font-size: 28px;
+  }
+
+  .header-left p {
+    font-size: 15px;
+  }
+
+  .hero-btn1,
+  .hero-btn2 {
+    width: 100%;
+    margin: 8px 0 0;
+    text-align: center;
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about-me {
+    padding: 40px 20px;
+  }
+
+  .about-left img {
+    max-width: 100%;
+  }
+
+  .about-left h3 {
+    font-size: 24px;
+  }
+
+  .skill-name {
+    width: 110px;
+    font-size: 12px;
+  }
+
+  /* ---------- WORK ---------- */
+  .work {
+    padding: 40px 20px;
+  }
+
+  .work > h3 {
+    font-size: 24px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 20px;
+  }
+
+  /* ---------- FOOTER ---------- */
+  footer {
+    padding: 40px 20px 20px;
+  }
+
+  .footer-inner h2 {
+    font-size: 22px;
+  }
+
+  .footer-links {
+    font-size: 12.5px;
+  }
+}
